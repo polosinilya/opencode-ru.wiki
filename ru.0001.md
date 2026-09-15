@@ -15,7 +15,7 @@
 
 ### Linux (deb, amd64)
 ```bash
-sudo dpkg -i opencode_1.18.30-ru6_amd64.deb
+sudo dpkg -i opencode_1.18.30-ru.0001_amd64.deb
 opencode --version
 ```
 
@@ -39,7 +39,8 @@ setx OPENCODE_LANG ru
 Основано на `sst/opencode` (ветка `dev`, база `1.18.30`), лицензия MIT.
 
 ## Файлы
+
 * [opencode-ru-setup.exe](https://github.com/polosinilya/opencode-ru/releases/download/v1.18.30-ru.0001/opencode-ru-setup.exe)
-* [opencode_1.18.30-ru6_amd64.deb](https://github.com/polosinilya/opencode-ru/releases/download/v1.18.30-ru.0001/opencode_1.18.30-ru6_amd64.deb)
+* [opencode_1.18.30-ru.0001_amd64.deb](https://github.com/polosinilya/opencode-ru/releases/download/v1.18.30-ru.0001/opencode_1.18.30-ru.0001_amd64.deb)
 
 [← Все релизы](Home)

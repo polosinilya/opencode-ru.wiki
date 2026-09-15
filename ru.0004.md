@@ -10,7 +10,7 @@
 - **Проверка раскладки перед отправкой** — опция `layout_check_on_submit` (диалог с исправленным текстом).
 - **Новый: экспорт транскрипта сессии в DOCX** — нативно, без внешних программ (pandoc/LibreOffice не нужны).
 
-## Что нового в ru10
+## Что нового в ru.0004
 - Экспорт сессии в **DOCX** (Word/LibreOffice/OpenOffice): заголовки, **жирный**/**курсив**/`код`, блоки кода, списки, ссылки.
 - В диалоге экспорта появился выбор **Format: Markdown / DOCX** (Tab — переключение опций, Space — смена формата).
 - Markdown-экспорт работает как раньше.
@@ -22,7 +22,7 @@
 
 ### Linux (deb, amd64)
 ```bash
-sudo dpkg -i opencode_1.18.31-ru10_amd64.deb
+sudo dpkg -i opencode_1.18.31-ru.0004_amd64.deb
 opencode --version
 ```
 
@@ -45,7 +45,8 @@ setx OPENCODE_LANG ru
 Основано на `sst/opencode` (ветка `dev`), лицензия MIT.
 
 ## Файлы
+
 * [opencode-ru-setup.exe](https://github.com/polosinilya/opencode-ru/releases/download/v1.18.31-ru.0004/opencode-ru-setup.exe)
-* [opencode_1.18.31-ru10_amd64.deb](https://github.com/polosinilya/opencode-ru/releases/download/v1.18.31-ru.0004/opencode_1.18.31-ru10_amd64.deb)
+* [opencode_1.18.31-ru.0004_amd64.deb](https://github.com/polosinilya/opencode-ru/releases/download/v1.18.31-ru.0004/opencode_1.18.31-ru.0004_amd64.deb)
 
 [← Все релизы](Home)

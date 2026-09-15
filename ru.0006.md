@@ -10,7 +10,7 @@
 - **Проверка раскладки перед отправкой** — опция `layout_check_on_submit`.
 - **Нативный экспорт сессии в DOCX** — без pandoc/LibreOffice: заголовки, **жирный**, _курсив_, `код`, блоки кода, настоящие списки (маркированные/нумерованные), таблицы и **кликабельные гиперссылки**.
 
-## Что нового в ru13
+## Что нового в ru.0006
 - При снятых галочках в экспорте больше **не остаются заголовки исключённых разделов** (`Tool: …`, `Input:`, `Output:`, `Thinking:`).
 - В заголовке ассистента всегда пишется его имя (агент), даже если метаданные выключены: `## Assistant (Build)`.
 
@@ -21,7 +21,7 @@
 
 ### Linux (deb, amd64)
 ```bash
-sudo dpkg -i opencode_1.18.31-ru13_amd64.deb
+sudo dpkg -i opencode_1.18.31-ru.0006_amd64.deb
 opencode --version
 ```
 
@@ -34,7 +34,8 @@ opencode --version
 Основано на `sst/opencode` (ветка `dev`), лицензия MIT.
 
 ## Файлы
+
 * [opencode-ru-setup.exe](https://github.com/polosinilya/opencode-ru/releases/download/v1.18.31-ru.0006/opencode-ru-setup.exe)
-* [opencode_1.18.31-ru13_amd64.deb](https://github.com/polosinilya/opencode-ru/releases/download/v1.18.31-ru.0006/opencode_1.18.31-ru13_amd64.deb)
+* [opencode_1.18.31-ru.0006_amd64.deb](https://github.com/polosinilya/opencode-ru/releases/download/v1.18.31-ru.0006/opencode_1.18.31-ru.0006_amd64.deb)
 
 [← Все релизы](Home)

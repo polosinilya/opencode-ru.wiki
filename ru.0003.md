@@ -13,7 +13,7 @@
   - перед отправкой промпт проверяется по словарю, при находке показывается диалог с исправленным текстом;
   - работает в промпте сессии, на стартовом экране и в ответе на вопрос модели.
 
-## Что нового в ru8
+## Что нового в ru.0003
 - `[` и `]` (клавиши для `х` и `ъ`) теперь конвертируются в начале и конце слова.
 - Отображаемая пунктуация по краям слов: `;`→ж, `'`→э, `,`→б, `.`→ю, `` ` ``→ё.
 - Подряд идущая отображаемая пунктуация: `j,]`v` → `объём`, `dth,k.l` → `верблюд`.
@@ -22,7 +22,7 @@
 
 ### Linux (deb, amd64)
 ```bash
-sudo dpkg -i opencode_1.18.31-ru8_amd64.deb
+sudo dpkg -i opencode_1.18.31-ru.0003_amd64.deb
 opencode --version
 ```
 
@@ -46,7 +46,8 @@ setx OPENCODE_LANG ru
 Основано на `sst/opencode` (ветка `dev`), лицензия MIT.
 
 ## Файлы
+
 * [opencode-ru-setup.exe](https://github.com/polosinilya/opencode-ru/releases/download/v1.18.31-ru.0003/opencode-ru-setup.exe)
-* [opencode_1.18.31-ru8_amd64.deb](https://github.com/polosinilya/opencode-ru/releases/download/v1.18.31-ru.0003/opencode_1.18.31-ru8_amd64.deb)
+* [opencode_1.18.31-ru.0003_amd64.deb](https://github.com/polosinilya/opencode-ru/releases/download/v1.18.31-ru.0003/opencode_1.18.31-ru.0003_amd64.deb)
 
 [← Все релизы](Home)

@@ -10,7 +10,7 @@
 - **Проверка раскладки перед отправкой** — опция `layout_check_on_submit`.
 - **Нативный экспорт сессии в DOCX** — заголовки, списки, таблицы, гиперссылки.
 
-## Что нового в ru14
+## Что нового в ru.0007
 - Перед преобразованием в кириллицу результат проверяется по **русскому словарю** (hunspell, полная морфология). Поэтому названия продуктов и идентификаторы (`Google`, `opencode`, `LibreOffice`, `Docker`, `Python`, `GitHub`) больше **не преобразуются**, а настоящий русский текст в неверной раскладке исправляется (включая словоформы: `Ghbdtnf` → `Привета`).
 
 > Проверка использует системный словарь hunspell (`hunspell-ru`). На Linux он уже есть. Если словаря нет — поведение прежнее.
@@ -22,7 +22,7 @@
 
 ### Linux (deb, amd64)
 ```bash
-sudo dpkg -i opencode_1.18.31-ru14_amd64.deb
+sudo dpkg -i opencode_1.18.31-ru.0007_amd64.deb
 opencode --version
 ```
 
@@ -35,7 +35,8 @@ opencode --version
 Основано на `sst/opencode` (ветка `dev`), лицензия MIT.
 
 ## Файлы
+
 * [opencode-ru-setup.exe](https://github.com/polosinilya/opencode-ru/releases/download/v1.18.31-ru.0007/opencode-ru-setup.exe)
-* [opencode_1.18.31-ru14_amd64.deb](https://github.com/polosinilya/opencode-ru/releases/download/v1.18.31-ru.0007/opencode_1.18.31-ru14_amd64.deb)
+* [opencode_1.18.31-ru.0007_amd64.deb](https://github.com/polosinilya/opencode-ru/releases/download/v1.18.31-ru.0007/opencode_1.18.31-ru.0007_amd64.deb)
 
 [← Все релизы](Home)

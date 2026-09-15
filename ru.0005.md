@@ -10,7 +10,7 @@
 - **Проверка раскладки перед отправкой** — опция `layout_check_on_submit`.
 - **Нативный экспорт сессии в DOCX** — без pandoc/LibreOffice. Поддерживает заголовки, **жирный**, _курсив_, `код`, блоки кода, списки, ссылки и **таблицы**.
 
-## Что нового в ru11
+## Что нового в ru.0005
 - Таблицы Markdown теперь рендерятся как настоящие таблицы Word (с границами и жирной шапкой).
 
 ## Как экспортировать
@@ -20,7 +20,7 @@
 
 ### Linux (deb, amd64)
 ```bash
-sudo dpkg -i opencode_1.18.31-ru11_amd64.deb
+sudo dpkg -i opencode_1.18.31-ru.0005_amd64.deb
 opencode --version
 ```
 
@@ -33,7 +33,8 @@ opencode --version
 Основано на `sst/opencode` (ветка `dev`), лицензия MIT.
 
 ## Файлы
+
 * [opencode-ru-setup.exe](https://github.com/polosinilya/opencode-ru/releases/download/v1.18.31-ru.0005/opencode-ru-setup.exe)
-* [opencode_1.18.31-ru11_amd64.deb](https://github.com/polosinilya/opencode-ru/releases/download/v1.18.31-ru.0005/opencode_1.18.31-ru11_amd64.deb)
+* [opencode_1.18.31-ru.0005_amd64.deb](https://github.com/polosinilya/opencode-ru/releases/download/v1.18.31-ru.0005/opencode_1.18.31-ru.0005_amd64.deb)
 
 [← Все релизы](Home)
