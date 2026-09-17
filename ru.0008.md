@@ -10,6 +10,13 @@
 - **Проверка раскладки перед отправкой** — опция `layout_check_on_submit`.
 - **Нативный экспорт сессии в DOCX** — заголовки, списки, таблицы, гиперссылки.
 
+## Разделы
+- [Установка](Установка)
+- [Возможности](Возможности)
+- [Раскладка](Раскладка)
+- [Экспорт в DOCX](Экспорт-DOCX)
+- [FAQ](FAQ)
+
 ## Что нового в ru.0008
 - Проверка по **русскому словарю теперь кроссплатформенная**: словарь hunspell (`ru_RU.dic` + правила аффиксов) встроен в сборку, движок аффиксов реализован на JS. Работает одинаково на Linux и Windows, без системных зависимостей.
 - Названия продуктов и идентификаторы (`Google`, `opencode`, `LibreOffice`, `Docker`, `Python`, `GitHub`) **не преобразуются**, а настоящий русский текст в неверной раскладке исправляется с учётом словоформ (`Ghbdtnf` → `Привета`).
@@ -38,4 +45,4 @@ opencode --version
 * [opencode-ru-setup.exe](https://github.com/polosinilya/opencode-ru/releases/download/v1.18.31-ru.0008/opencode-ru-setup.exe)
 * [opencode_1.18.31-ru.0008_amd64.deb](https://github.com/polosinilya/opencode-ru/releases/download/v1.18.31-ru.0008/opencode_1.18.31-ru.0008_amd64.deb)
 
-[← Все релизы](Home)
+[← На главную](Home)
